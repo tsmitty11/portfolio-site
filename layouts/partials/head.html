@@ -65,7 +65,6 @@
             background:#fff;
             color:#222;
             border:1px solid #ddd;
-            box-shadow:0 6px 16px rgba(0,0,0,0.12);
             border-radius:999px;
             padding:0.4rem 1.2rem;
             font-size:0.85rem;
@@ -85,6 +84,11 @@
             background-repeat:no-repeat;
             overflow:hidden;
             padding-bottom:var(--aspect,130%);
+        }
+        /* Keep lightbox media flat, including the library's video shadow. */
+        .glightbox-container .gslide-image img,
+        .glightbox-container .gslide-video {
+            box-shadow: none;
         }
         /* GLightbox description tweaks */
         .glightbox-container .gdesc-inner,

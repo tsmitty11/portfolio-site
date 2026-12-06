@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Shared navbar stays flat in every state, including after scrolling. */
+#navbar,
+#navbar .navbar {
+  box-shadow: none;
+  filter: none;
+}
+
 @layer base {
   html,
   body {
@@ -19,6 +26,15 @@
 }
 
 @layer components {
+  /* Flat paper surfaces; keyboard focus outlines remain visible. */
+  .btn,
+  .btn:hover,
+  .btn:active,
+  .modal-box {
+    box-shadow: none;
+    text-shadow: none;
+  }
+
   /* Primary actions use the logo color */
   .btn-primary {
     border: 0;

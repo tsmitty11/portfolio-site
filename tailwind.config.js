@@ -50,10 +50,6 @@ module.exports = {
       aspectRatio: {
         '1.29': '1.29', // Adds aspect-[1.29] for a 413:320 ratio
       },
-      boxShadow: {
-        'airbnb': '0 6px 16px rgba(0, 0, 0, 0.12)',
-        'airbnb-sm': '0 1px 2px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.05)',
-      },
     },
     fontFamily: {
       'body': sansStack,

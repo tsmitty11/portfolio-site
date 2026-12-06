@@ -1,6 +1,6 @@
 <!-- Navbar -->
 
-<header id="navbar" class="sticky top-0 z-40 w-full bg-base-100 border-b border-base-300 transition-shadow duration-300">
+<header id="navbar" class="sticky top-0 z-40 w-full bg-base-100 border-b border-base-300 duration-300">
   <div class="navbar max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-10 h-20">
     <div class="navbar-start">
       <a href="{{ .Site.BaseURL }}" class="flex items-center">
@@ -25,13 +25,13 @@
 
       <!-- Mobile menu (Airbnb-style pill) -->
       <details class="dropdown dropdown-end lg:hidden" id="mobile-menu">
-        <summary class="flex items-center justify-center w-11 h-11 rounded-full border border-base-300 cursor-pointer list-none hover:shadow-airbnb-sm transition-shadow [&::-webkit-details-marker]:hidden">
+        <summary class="flex items-center justify-center w-11 h-11 rounded-full border border-base-300 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
           <span class="sr-only">Open menu</span>
           <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
         </summary>
-        <ul class="menu dropdown-content mt-3 w-60 rounded-xl bg-base-100 p-2 shadow-airbnb border border-base-300 z-50">
+        <ul class="menu dropdown-content mt-3 w-60 rounded-xl bg-base-100 p-2 border border-base-300 z-50">
           {{ range .Site.Menus.main }}
             <li>
               <a href="{{ .URL }}" class="py-3 text-sm font-medium">{{ .Name }}</a>

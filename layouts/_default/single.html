@@ -120,7 +120,7 @@
           </form>
         </div>
         -->
-        <div class="p-6 mb-6 rounded-xl border border-base-300 shadow-airbnb">
+        <div class="p-6 mb-6 rounded-xl border border-base-300">
           <h4 class="mb-5 text-lg font-semibold text-base-content">Latest posts</h4>
           {{ $latestPosts := first 3 (where .Site.RegularPages "Type" "post") }}
           {{ if $latestPosts }}

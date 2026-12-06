@@ -73,4 +73,4 @@ reading_time: 8
 
 <p class="text-gunmetal">Whatever you decide, best of luck with your business endeavors. Until next time!</p>
 
-<a href="https://calendly.com/hiretomsmith/hiretomsmith" target="_blank"><img src="/images/blog-cta-banner.jpg" alt="Hire Tom Smith today!" class="border border-gunmetal rounded-lg hover:shadow-lg transition-all"></a>
+<a href="https://calendly.com/hiretomsmith/hiretomsmith" target="_blank"><img src="/images/blog-cta-banner.jpg" alt="Hire Tom Smith today!" class="border border-gunmetal rounded-lg transition-all"></a>

@@ -7,3 +7,12 @@
   HUGO_EXTENDED = "true"
   HUGO_ENV = "production"
   NODE_VERSION = "20"
+
+# Set RATE_SHEET_PASSWORD in the Netlify UI (Functions scope), then redeploy.
+# Use a random password or passphrase of 16–256 characters; never commit it.
+# Changing it and redeploying invalidates existing access cookies.
+# Test this gate with Netlify Dev; plain `hugo server` does not run edge functions.
+# Cover the canonical URL, the no-slash URL, and direct index.html requests.
+[[edge_functions]]
+  function = "rate-sheet-auth"
+  path = "/rate-sheet*"

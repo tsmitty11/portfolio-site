@@ -26,7 +26,7 @@
 
     <!-- Prevent AI Training -->
 
-    <meta name="robots" content="noai, noimageai">
+    <meta name="robots" content="{{ if .Params.noindex }}noindex, nofollow, {{ end }}noai, noimageai">
 
     <script>
     window.cookieConsent = localStorage.getItem('cookieConsent');

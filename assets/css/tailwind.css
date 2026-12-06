@@ -102,3 +102,72 @@
     transform: rotate(360deg);
   }
 }
+
+/* Rate sheet: flat ruled rows, with detail panels directly beneath each service. */
+.rate-table { width: 100%; border-collapse: collapse; text-align: left; }
+.rate-table thead th {
+  padding: 0 1rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #666;
+}
+.rate-table thead th:first-child { width: 30%; }
+.rate-table thead th:last-child { width: 18%; text-align: right; }
+.rate-summary { border-top: 1px solid #ddd; cursor: pointer; }
+.rate-summary:hover { background: #f7f7f7; }
+.rate-summary th, .rate-summary td { padding: 1.5rem 1rem; vertical-align: top; }
+.rate-summary th { font-weight: 500; }
+.rate-toggle {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  width: 100%;
+  text-align: left;
+}
+.rate-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.rate-indicator { flex: 0 0 0.75rem; font-weight: 400; }
+.rate-indicator::before { content: "+"; }
+.rate-toggle[aria-expanded="true"] .rate-indicator::before { content: "−"; }
+.rate-short-description { color: #666; font-size: 0.875rem; }
+.rate-price { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rate-detail td { padding: 0; }
+.rate-detail-panel {
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 280ms ease, opacity 200ms ease, visibility 0s;
+}
+.rate-detail.is-collapsed .rate-detail-panel {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 280ms ease, opacity 200ms ease, visibility 0s 280ms;
+}
+.rate-detail-clip { min-height: 0; overflow: hidden; }
+.rate-detail-content {
+  border-top: 1px solid #eee;
+  padding: 1.25rem 1rem 1.5rem 2.5rem;
+}
+.rate-detail p { max-width: 42rem; color: #666; font-size: 0.875rem; line-height: 1.75; }
+.rate-detail .rate-revisions { margin-top: 0.75rem; }
+.rate-revisions span { color: #222; font-weight: 500; }
+.rate-table tbody { border-bottom: 1px solid #ddd; }
+.rate-category th { padding: 2.5rem 1rem 1rem; }
+.rate-category h2 { font-size: 1.125rem; font-weight: 600; }
+.rate-category:first-child th { padding-top: 1rem; }
+.rate-terms { font-size: 0.875rem; }
+.rate-terms th, .rate-terms td { padding: 1rem; }
+@media (max-width: 639px) {
+  .rate-category th { padding-left: 0.625rem; padding-right: 0.625rem; }
+  .rate-table thead th:first-child { width: 35%; }
+  .rate-table thead th:last-child { width: 22%; }
+  .rate-table thead th { padding-left: 0.625rem; padding-right: 0.625rem; }
+  .rate-summary th, .rate-summary td { font-size: 0.8125rem; padding: 1.25rem 0.625rem; }
+  .rate-toggle { gap: 0.375rem; }
+  .rate-detail-content { padding-left: 1.75rem; padding-right: 0.625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rate-detail-panel,
+  .rate-detail.is-collapsed .rate-detail-panel { transition: none; }
+}

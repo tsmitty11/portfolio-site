@@ -10,6 +10,7 @@
     <tbody>
       {{ $category := "" }}
       {{ range $index, $service := .Params.services }}
+      {{ if not .hidden }}
       {{ if ne .category $category }}
       <tr class="rate-category"><th colspan="3"><h2>{{ .category }}</h2></th></tr>
       {{ $category = .category }}
@@ -31,11 +32,15 @@
               <div class="rate-detail-content">
                 <p>{{ .description }}</p>
                 <p class="rate-revisions"><span>{{ .revisions_label | default "Included:" }}</span> {{ .revisions }}</p>
+                {{ with .details }}
+                <div class="rate-package-details prose prose-sm max-w-none mt-6">{{ . | markdownify }}</div>
+                {{ end }}
               </div>
             </div>
           </div>
         </td>
       </tr>
+      {{ end }}
       {{ end }}
     </tbody>
   </table>

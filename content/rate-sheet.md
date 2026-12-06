@@ -13,18 +13,142 @@ services:
     summary: "Original logo identity developed from the ground up."
     description: "Develop a distinctive original logo through visual research and two to three initial creative concepts. Includes refinement of the selected direction, primary and secondary lockups where appropriate, and production-ready vector and raster files."
     revisions: "2 rounds of revisions"
+    details: |
+      ### Included deliverables
+
+      - **Creative discovery:** Review of the supplied brief and brand objectives
+      - **Visual research:** Competitor review and visual references to inform logo development
+      - **Logo concepts:** 2–3 initial creative concepts
+      - **Logo refinement:** Development of one selected concept into a final logo
+      - **Primary logo:** 1 finalized primary logo
+      - **Secondary logo:** An alternative lockup, where appropriate
+      - **Logo variations:** Full-color, monochrome and reversed versions
+      - **Source files:** Editable vector logo artwork
+      - **Exported assets:** SVG, EPS, PDF, PNG and JPG
+
+      ### Revisions & Scope
+
+      Includes 2 consolidated rounds of revisions to the selected concept. Additional concepts, revisions or expanded scope are billed at $75/hour with approval.
+
+      Brand guidelines, a broader color and typography system, supporting graphic elements and collateral design are not included in the base logo package.
   - category: "Branding & Visual Identity"
-    name: "Brand Guide"
+    name: "Essential Brand Identity"
     price: "$2,250"
-    summary: "Logo design and essential visual identity guidelines."
-    description: "Establish a cohesive visual identity with original logo design, a defined color palette, typography recommendations and logo usage rules. Includes an approximately 8–12-page brand guide and organized assets for consistent implementation."
-    revisions: "2 rounds of revisions"
+    summary: "An original logo and foundational visual identity with essential brand guidelines."
+    description: "Establish a consistent visual identity through original logo design, a coordinated color palette, typography and essential usage rules. Includes an 8–12-page brand guidelines document and production-ready logo assets for everyday marketing use."
+    revisions: "2 rounds per phase (up to 4 total)."
+    details: |
+      ### Included deliverables
+      
+      - **Creative discovery:** Review of supplied brief and brand objectives
+      - **Visual research:** Competitor review and visual references
+      - **Logo concepts:** 2 initial creative directions
+      - **Primary logo:** 1 finalized primary logo
+      - **Secondary logo:** 1 alternative logo lockup
+      - **Brand mark:** Standalone symbol or submark, where applicable
+      - **Logo variations:** Full-color, monochrome and reversed
+      - **Color palette:** Primary and secondary brand colors
+      - **Color specifications:** HEX, RGB and CMYK
+      - **Typography:** Primary and secondary typefaces
+      - **Typographic hierarchy:** Basic heading and body text styles
+      - **Logo clear space:** Minimum spacing requirements
+      - **Logo sizing:** Minimum reproduction sizes
+      - **Logo misuse:** Examples of incorrect logo usage
+      - **Brand guidelines:** 8–12-page PDF
+      - **Source files:** Editable vector assets
+      - **Exported assets:** SVG, EPS, PDF, PNG and JPG
+      
+      ### Project phases and revisions
+      
+      - **Phase 1 — Creative Direction & Identity Development:** Research, initial concepts, logo refinement, color and typography. Includes 2 consolidated revision rounds.
+      - **Phase 2 — Documentation & Delivery:** Brand guidelines and final asset preparation. Includes 2 consolidated revision rounds.
+      
+      ### Revisions & Approvals
+      
+      Each designated project phase includes up to two consolidated rounds of revisions, not two rounds per individual deliverable or guideline section. Feedback must be collected and submitted by a single agency representative.
+      
+      Approval of a project phase constitutes acceptance of its creative direction and deliverables. Requests to revisit previously approved work, explore additional creative directions or exceed the defined project scope will be billed at $75/hour.
+      
+      Conceptual brand applications are provided for illustrative purposes and do not include production-ready collateral unless explicitly specified.
+      
+      ### Scope Exclusions
+      
+      The following services and expenses are not included in either package unless separately quoted:
+      
+      - Brand strategy and positioning development
+      - Naming and tagline development
+      - Copywriting and tone-of-voice guidelines
+      - Custom typeface development
+      - Full custom illustration or icon libraries
+      - Production-ready marketing collateral
+      - Website design and development
+      - Trademark research and registration
+      - Font, photography and stock asset licensing
   - category: "Branding & Visual Identity"
     name: "Comprehensive Visual Identity System"
-    price: "$3,750"
-    summary: "An expanded identity system for consistent brand expression."
-    description: "Build on the core logo and brand guidelines with an extended graphic language, imagery direction, supporting visual elements and representative brand applications. Includes a documented identity system and organized production-ready assets."
-    revisions: "2 rounds of revisions"
+    price: "$4,500"
+    summary: "A scalable visual identity system with expanded graphic language, art direction and implementation guidelines."
+    description: "Develop a complete visual language extending beyond the logo, with custom graphic elements, patterns, imagery direction, layout principles and conceptual brand applications. Includes a 20–30-page guidelines document and an organized library of reusable assets."
+    revisions: "2 rounds per phase (up to 6 total)."
+    details: |
+      ### Included deliverables
+      
+      - **Creative discovery:** Review of brand objectives, positioning and audience
+      - **Visual research:** Competitor and visual landscape review
+      - **Moodboards:** 2–3 creative directions
+      - **Logo concepts:** 2–3 initial concepts
+      - **Primary logo:** 1 finalized primary logo
+      - **Secondary logos:** Up to 2 alternative lockups
+      - **Brand mark:** Standalone symbol or submark, where applicable
+      - **Logo variations:** Full-color, monochrome and reversed
+      - **Color palette:** Expanded primary, secondary and accent colors
+      - **Color specifications:** HEX, RGB and CMYK
+      - **Color application:** Color combinations and usage hierarchy
+      - **Typography:** Comprehensive typographic system
+      - **Typographic hierarchy:** Heading, body, caption and display styles
+      - **Logo clear space:** Minimum spacing requirements
+      - **Logo sizing:** Minimum reproduction sizes
+      - **Logo misuse:** Examples of incorrect logo usage
+      - **Graphic language:** Up to 5 custom supporting graphic elements
+      - **Brand patterns:** Up to 2 custom patterns or textures
+      - **Iconography direction:** Stylistic rules and sample icons
+      - **Photography direction:** Subject matter, composition, lighting and treatment
+      - **Illustration direction:** Stylistic guidance, where applicable
+      - **Layout system:** Grid, spacing and composition principles
+      - **Art direction:** Guidance for applying the visual identity across channels
+      - **Brand applications:** Up to 5 conceptual application mockups
+      - **Brand guidelines:** 20–30-page PDF
+      - **Asset library:** Organized collection of reusable brand assets
+      - **Source files:** Editable vector and design assets
+      - **Exported assets:** SVG, EPS, PDF, PNG and JPG
+      
+      ### Project phases and revisions
+      
+      - **Phase 1 — Creative Direction:** Research, moodboards and initial concepts. Includes 2 consolidated revision rounds and approval of a single creative direction.
+      - **Phase 2 — Identity Development:** Logo, colors, typography and supporting visual elements. Includes 2 consolidated revision rounds and approval of the complete visual identity.
+      - **Phase 3 — Documentation & Delivery:** Guidelines, conceptual applications and final asset preparation. Includes 2 consolidated revision rounds.
+      
+      ### Revisions & Approvals
+      
+      Each designated project phase includes up to two consolidated rounds of revisions, not two rounds per individual deliverable or guideline section. Feedback must be collected and submitted by a single agency representative.
+      
+      Approval of a project phase constitutes acceptance of its creative direction and deliverables. Requests to revisit previously approved work, explore additional creative directions or exceed the defined project scope will be billed at $75/hour.
+      
+      Conceptual brand applications are provided for illustrative purposes and do not include production-ready collateral unless explicitly specified.
+      
+      ### Scope Exclusions
+      
+      The following services and expenses are not included in either package unless separately quoted:
+      
+      - Brand strategy and positioning development
+      - Naming and tagline development
+      - Copywriting and tone-of-voice guidelines
+      - Custom typeface development
+      - Full custom illustration or icon libraries
+      - Production-ready marketing collateral
+      - Website design and development
+      - Trademark research and registration
+      - Font, photography and stock asset licensing
   - category: "Branding & Visual Identity"
     name: "Creative Direction & Moodboards"
     price: "$600"
@@ -177,6 +301,7 @@ services:
     revisions: "2 rounds of revisions"
   - category: "Digital Marketing & Advertising"
     name: "Kinetic Product Demo (30–60 Seconds)"
+    hidden: true
     price: "$2,500+"
     summary: "A fast-paced animated overview of a digital product."
     description: "Create a 30–60-second motion-led product overview using supplied messaging, interface assets and product references. Includes visual sequencing, animated typography and interface highlights. Complex animation, sound and custom production are scoped separately."
@@ -213,6 +338,7 @@ services:
     revisions: "2 rounds of revisions"
   - category: "Print & Sales Collateral"
     name: "Case Study Design (2–4 Pages)"
+    hidden: true
     price: "$600"
     summary: "A branded case study formatted for sales and marketing use."
     description: "Design a two- to four-page case study using supplied narrative, results and imagery. Includes clear presentation of the challenge, approach and outcomes, with branded layouts and final PDF files suitable for digital distribution or standard printing."
@@ -225,13 +351,13 @@ services:
     revisions: "2 rounds of revisions"
   - category: "Print & Sales Collateral"
     name: "Presentation Design (Up to 10 Slides)"
-    price: "$1,000"
+    price: "$1,000+"
     summary: "A professionally designed short presentation deck."
     description: "Design up to ten presentation slides using supplied content and an established visual identity. Includes cohesive slide layouts, typography, straightforward data visualization and an editable deck in an agreed presentation format."
     revisions: "2 rounds of revisions"
   - category: "Print & Sales Collateral"
     name: "Presentation Design (Up to 20 Slides)"
-    price: "$1,750"
+    price: "$1,750+"
     summary: "A cohesive presentation deck of up to twenty slides."
     description: "Design up to twenty presentation slides using supplied content, brand assets and messaging. Includes a consistent visual narrative, varied slide compositions, straightforward charts and an editable deck in an agreed presentation format."
     revisions: "2 rounds of revisions"
@@ -285,7 +411,7 @@ Prepaid monthly capacity for ongoing agency support. These engagements are scope
 
 ## General Terms
 
-- Flat-rate deliverables include two consolidated rounds of revisions within the approved scope. A round consists of one consolidated set of feedback.
+- Flat-rate deliverables include two consolidated rounds of revisions within the approved scope, unless a package specifies a per-phase revision allowance. A round consists of one consolidated set of feedback.
 - Additional revisions, expanded scope and custom requests are billed at $75/hour with approval.
 - Pricing assumes final copy, content, brand assets, specifications and project requirements are supplied by the agency. Copywriting, naming, research beyond the stated scope and content production are excluded unless specifically agreed.
 - Prices marked with a plus sign are starting rates; final pricing is confirmed after scoping.

@@ -7025,6 +7025,10 @@ details.collapse summary::-webkit-details-marker {
     padding-top: 5rem;
   }
 
+  .lg\:text-center {
+    text-align: center;
+  }
+
   .lg\:text-4xl {
     font-size: 2.25rem;
     line-height: 2.5rem;

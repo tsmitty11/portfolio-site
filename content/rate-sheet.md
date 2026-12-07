@@ -42,7 +42,7 @@ services:
       
       - **Creative discovery:** Review of supplied brief and brand objectives
       - **Visual research:** Competitor review and visual references
-      - **Logo concepts:** 2 initial creative directions
+      - **Logo concepts:** 2–3 initial creative directions
       - **Primary logo:** 1 finalized primary logo
       - **Secondary logo:** 1 alternative logo lockup
       - **Brand mark:** Standalone symbol or submark, where applicable

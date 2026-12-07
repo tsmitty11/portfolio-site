@@ -12,7 +12,7 @@
       <ul class="flex items-center gap-1">
         {{ range .Site.Menus.main }}
           <li>
-            <a href="{{ .URL }}" class="block rounded-full px-4 py-2.5 text-sm font-medium text-base-content hover:bg-base-200 transition-colors">{{ .Name }}</a>
+            <a href="{{ .Params.href | default .URL }}" class="block rounded-full px-4 py-2.5 text-sm font-medium text-base-content hover:bg-base-200 transition-colors">{{ .Name }}</a>
           </li>
         {{ end }}
       </ul>
@@ -34,7 +34,7 @@
         <ul class="menu dropdown-content mt-3 w-60 rounded-xl bg-base-100 p-2 border border-base-300 z-50">
           {{ range .Site.Menus.main }}
             <li>
-              <a href="{{ .URL }}" class="py-3 text-sm font-medium">{{ .Name }}</a>
+              <a href="{{ .Params.href | default .URL }}" class="py-3 text-sm font-medium">{{ .Name }}</a>
             </li>
           {{ end }}
         </ul>

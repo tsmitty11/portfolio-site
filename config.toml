@@ -40,8 +40,9 @@ title = "Tom Smith Design"
    [[menu.main]]
     identifier = "resume"
     name = "Resume"
-    url = "/media/Thomas%20Smith%20Resum%C3%A9%202026.pdf"
+    url = "/media/Thomas%20Elliott%20Smith%20Resume.pdf"
     weight = 5
+    params = { href = "/media/Thomas%20Elliott%20Smith%20Resume.pdf" }
 
   [[menu.main]]
     identifier = "contact"

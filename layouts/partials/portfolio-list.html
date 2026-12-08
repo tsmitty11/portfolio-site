@@ -4,15 +4,33 @@
     }
     .headline-item {
         grid-area: 1 / 1;
-        opacity: 0;
-        transform: translateY(6px);
-        transition: opacity 0.55s ease-in-out, transform 0.55s ease-in-out;
+        visibility: hidden;
         pointer-events: none;
     }
-    .headline-item.headline-item-active {
-        opacity: 1;
-        transform: translateY(0);
-        pointer-events: auto;
+    .headline-item:first-child {
+        visibility: visible;
+    }
+    .headline-carousel.is-typing .headline-item:first-child {
+        opacity: 0;
+    }
+    .headline-typed {
+        grid-area: 1 / 1;
+        align-self: start;
+    }
+    .headline-typed::after {
+        content: '';
+        display: inline-block;
+        height: 0.85em;
+        border-right: 0.045em solid currentColor;
+        margin-left: 0.06em;
+        vertical-align: -0.05em;
+        animation: headline-caret 1s step-end infinite;
+    }
+    @keyframes headline-caret {
+        50% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .headline-typed::after { animation: none; }
     }
 </style>
 
@@ -20,7 +38,7 @@
     <div class="pt-12 pb-10 px-4 mx-auto max-w-screen-xl text-center lg:pt-20 lg:pb-14 lg:px-12">
         <p class="section-eyebrow mb-4">Tom Smith Design</p>
         <h1 class="mb-5 text-4xl font-semibold tracking-tight leading-none md:text-5xl lg:text-6xl text-base-content">
-            <span class="headline-carousel" id="headline-carousel" aria-live="polite" aria-atomic="true">
+            <span class="headline-carousel" id="headline-carousel">
                 <span class="headline-item">Full-Stack Designer</span>
                 <span class="headline-item" aria-hidden="true">Creative Director</span>
                 <span class="headline-item" aria-hidden="true">Motion Designer</span>
@@ -88,20 +106,52 @@
 
 <script>
     document.addEventListener('DOMContentLoaded', () => {
-        // Headline carousel
-        const headlineItems = Array.from(document.querySelectorAll('#headline-carousel .headline-item'));
-        if (headlineItems.length > 1) {
-            let headlineCurrent = 0;
-            headlineItems[0].classList.add('headline-item-active');
-            setInterval(() => {
-                headlineItems[headlineCurrent].classList.remove('headline-item-active');
-                headlineItems[headlineCurrent].setAttribute('aria-hidden', 'true');
-                headlineCurrent = (headlineCurrent + 1) % headlineItems.length;
-                headlineItems[headlineCurrent].classList.add('headline-item-active');
-                headlineItems[headlineCurrent].removeAttribute('aria-hidden');
-            }, 2800);
-        } else if (headlineItems.length === 1) {
-            headlineItems[0].classList.add('headline-item-active');
+        // Keep the original phrases in the grid to reserve space and provide
+        // a stable heading for screen readers and browsers without JavaScript.
+        const headline = document.getElementById('headline-carousel');
+        const phrases = Array.from(headline.querySelectorAll('.headline-item'), item => item.textContent);
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        if (phrases.length > 1) {
+            const typed = document.createElement('span');
+            typed.className = 'headline-typed';
+            typed.setAttribute('aria-hidden', 'true');
+            let timer;
+            let current = 0;
+            let length = 0;
+            let deleting = false;
+
+            const tick = () => {
+                const phrase = phrases[current];
+                length += deleting ? -1 : 1;
+                typed.textContent = phrase.slice(0, length);
+                let delay = deleting ? 35 : 80;
+                if (!deleting && length === phrase.length) {
+                    deleting = true;
+                    delay = 1800;
+                } else if (deleting && length === 0) {
+                    deleting = false;
+                    current = (current + 1) % phrases.length;
+                    delay = 300;
+                }
+                timer = setTimeout(tick, delay);
+            };
+
+            const syncMotion = () => {
+                clearTimeout(timer);
+                headline.classList.toggle('is-typing', !reducedMotion.matches);
+                if (reducedMotion.matches) {
+                    typed.remove();
+                    return;
+                }
+                current = 0;
+                length = 0;
+                deleting = false;
+                typed.textContent = '';
+                headline.appendChild(typed);
+                timer = setTimeout(tick, 300);
+            };
+            reducedMotion.addEventListener('change', syncMotion);
+            syncMotion();
         }
 
         const cards = document.querySelectorAll('.portfolio-card');

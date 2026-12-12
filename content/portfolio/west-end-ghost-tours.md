@@ -30,6 +30,9 @@ gallery:
   - src: "/images/portfolio/west-end-ghost-tours/instagram-story.png"
     lightbox: "/images/portfolio/west-end-ghost-tours/instagram-story.png"
     alt: "West End Ghost Tours Instagram story promoting the self-guided tour"
+  - src: "/images/portfolio/west-end-ghost-tours/figma-overview.webp"
+    lightbox: "/images/portfolio/west-end-ghost-tours/figma-overview.webp"
+    alt: "West End Ghost Tours Figma overview with website layouts, logos, and social media designs"
 overview: "West End Ghost Tours is a self-guided ghost tour of Portland, Maine that I built with my partner through my venture studio, Hatrack Digital. She did the historical research, writing, and video editing/reels; I did the branding, design (UI/UX & marketing design), and development. The web app can be accessed via westendghost.com and features built-in navigation, JackboxTV-style 'rooms', spooky narrations, and Stripe integration for payment processing. My favorite parts of this project were the branding (this is one my favorite recent logos), as well as the process of going around Portland to take photos and video for the in-app content. From idea of deployment, we did everything inside of two weeks."
 features:
 - Product Design

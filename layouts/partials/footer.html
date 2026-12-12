@@ -26,8 +26,12 @@
                 <hr class="my-6 border-base-300 lg:my-8">
                 
                 <div class="flex flex-start">
-                    <a href="https://freelancersunion.org/"><img class="w-20 me-4" src="/images/fu-members-badge.png" alt="Freelancers Union Members Badge"></a>
-                    <a href="https://scad.edu"><img class="w-20" src="/images/scad-alumni-badge.png" alt="Freelancers Union Members Badge"></a>
+                    <a href="https://freelancersunion.org/" class="media-frame block w-20 me-4 bg-base-200 aspect-[167/181]">
+                        {{ partial "img.html" (dict "src" "/images/fu-members-badge.png" "alt" "Freelancers Union Members Badge" "widths" (slice 80 160) "sizes" "80px" "class" "footer-badge w-full h-full object-contain") }}
+                    </a>
+                    <a href="https://scad.edu" class="media-frame block w-20 bg-base-200 aspect-square self-start">
+                        {{ partial "img.html" (dict "src" "/images/scad-alumni-badge.png" "alt" "SCAD Alumni Badge" "widths" (slice 80 160) "sizes" "80px" "class" "footer-badge w-full h-full object-contain") }}
+                    </a>
             </div>
             </div>
             <div class="lg:mx-auto">

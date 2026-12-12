@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Match the footer's full #222 text color, preserving badge transparency. */
+.footer-badge {
+  filter: brightness(0) invert(13.333333%);
+}
+
 /* Shared navbar stays flat in every state, including after scrolling. */
 #navbar,
 #navbar .navbar {

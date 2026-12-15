@@ -3,17 +3,17 @@
   <header class="pt-12 pb-10 lg:pt-16">
     <div class="px-4 mx-auto w-full max-w-screen-xl text-center">
       <span class="block mb-4 text-sm font-semibold text-base-content">
-        Published <time class="font-normal text-base-content/70" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" pubdate>{{ .Date.Format "January 2, 2006" }}</time>
+        Published <time class="font-normal text-text-secondary" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" pubdate>{{ .Date.Format "January 2, 2006" }}</time>
       </span>
       <h1 class="mx-auto mb-4 max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-base-content sm:text-4xl lg:text-5xl">{{ .Title }}</h1>
-      <p class="text-lg max-w-[720px] mx-auto text-base-content/70">{{ .Description }}</p>
+      <p class="text-lg max-w-[720px] mx-auto text-text-secondary">{{ .Description }}</p>
     </div>
   </header>
   <div class="flex relative z-20 justify-between gap-12 px-4 mx-auto max-w-screen-xl sm:px-6 lg:px-10">
     <article class="xl:w-[828px] w-full max-w-none">
       <div class="flex flex-col lg:flex-row justify-between lg:items-center py-4 border-t border-b border-base-300">
-        <span class="text-base mb-3 lg:mb-0 text-base-content/80">
-          By <a href="#" rel="author" class="font-semibold text-base-content hover:underline">{{ .Params.author }}</a> in <a href="#" class="text-base-content/80 hover:underline">{{ .Params.category }}</a>
+        <span class="text-base mb-3 lg:mb-0 text-text-secondary">
+          By <a href="#" rel="author" class="font-semibold text-base-content hover:underline">{{ .Params.author }}</a> in <a href="#" class="text-text-secondary hover:underline">{{ .Params.category }}</a>
         </span>
         <aside aria-label="Share social media" class="-ml-3 lg:ml-0 flex flex-wrap items-center">
           <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm gap-2 font-semibold underline underline-offset-4">
@@ -36,7 +36,7 @@
           </button>
         </aside>
       </div>
-      <div class="prose prose-lg max-w-none text-gunmetal py-8 prose-headings:font-heading prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-primary-600 prose-img:rounded-xl">
+      <div class="prose prose-lg max-w-none text-text-secondary py-8 prose-headings:font-heading prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-primary-600 prose-img:rounded-xl">
         {{ .Content }}
       </div>
       <script>
@@ -44,7 +44,7 @@
           var wrapper = iframe.parentElement;
           var loader = document.createElement('div');
           loader.style.cssText = 'position:absolute;top:0;left:0;width:100%;height:100%;border-radius:12px;z-index:1;overflow:hidden;background:#f7f7f7;';
-          loader.innerHTML = '<div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(90deg,transparent 0%,rgba(0,0,0,0.04) 50%,transparent 100%);background-size:200% 100%;animation:loom-shimmer 1.6s ease-in-out infinite;"></div><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:12px;"><div style="width:48px;height:48px;border:3px solid rgba(0,0,0,0.08);border-top-color:#22333b;border-radius:50%;animation:loom-spin 0.8s linear infinite;"></div><span style="color:#717171;font-size:13px;font-family:Inter,sans-serif;letter-spacing:0.02em;">Loading video…</span></div>';
+          loader.innerHTML = '<div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(90deg,transparent 0%,rgba(0,0,0,0.04) 50%,transparent 100%);background-size:200% 100%;animation:loom-shimmer 1.6s ease-in-out infinite;"></div><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:12px;"><div style="width:48px;height:48px;border:3px solid rgba(0,0,0,0.08);border-top-color:#22333b;border-radius:50%;animation:loom-spin 0.8s linear infinite;"></div><span style="color:#7A7A7A;font-size:13px;font-family:Inter,sans-serif;letter-spacing:0.02em;">Loading video…</span></div>';
           if (!document.getElementById('loom-loader-styles')) {
             var style = document.createElement('style');
             style.id = 'loom-loader-styles';
@@ -102,19 +102,19 @@
       <div class="xl:w-[336px] sticky top-28">
         <h3 id="sidebar-label" class="sr-only">Sidebar</h3>
         <!--
-        <div class="p-4 mb-6 rounded-lg border border-gunmetal dark:border-gray-700">
-          <h4 class="mb-2 text-sm font-bold text-gunmetal dark:text-gray-400 uppercase">Signup for Tom's newsletter </h4>
-          <p class="mb-4 text-sm text-gunmetal dark:text-gray-400">Get the latest updates delivered to your inbox. Valuable content only! No spam-pinky promise.</p>
+        <div class="p-4 mb-6 rounded-lg border border-base-300">
+          <h4 class="mb-2 text-sm font-bold text-base-content uppercase">Signup for Tom's newsletter </h4>
+          <p class="mb-4 text-sm text-base-content">Get the latest updates delivered to your inbox. Valuable content only! No spam-pinky promise.</p>
           <form action="#">
             <label for="email-address-icon" class="sr-only">Your Email</label>
             <div class="relative mb-4">
               <div class="flex absolute inset-y-0 left-0 items-center pl-3 pointer-events-none">
-                <svg class="w-4 h-4 text-gunmetal dark:text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 16">
+                <svg class="w-4 h-4 text-base-content" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 16">
                   <path d="m10.036 8.278 9.258-7.79A1.979 1.979 0 0 0 18 0H2A1.987 1.987 0 0 0 .641.541l9.395 7.737Z"/>
                   <path d="M11.241 9.817c-.36.275-.801.425-1.255.427-.428 0-.845-.138-1.187-.395L0 2.6V14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V2.5l-8.759 7.317Z"/>
                 </svg>
               </div>
-              <input required type="text" id="email-address-icon" class="bg-gray-50 border border-gunmetal text-gunmetal text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full pl-9 p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500" placeholder="name@company.com">
+              <input required type="text" id="email-address-icon" class="bg-base-200 border border-base-300 text-base-content text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full pl-9 p-2.5 placeholder:text-text-muted" placeholder="name@company.com">
             </div>
             <button type="submit" class="text-white bg-primary-700 hover:bg-primary-800 focus:ring-4 focus:ring-primary-300 font-medium rounded-lg text-sm px-5 py-2.5 mr-2 mb-2 dark:bg-primary-600 dark:hover:bg-primary-700 focus:outline-none dark:focus:ring-primary-800 text-center w-full">Subscribe</button>
           </form>
@@ -127,23 +127,23 @@
             {{ range $latestPosts }}
               <div class="mb-6 pb-6 border-b border-base-300 last:mb-0 last:pb-0 last:border-0">
                 <h5 class="mb-2 text-base font-semibold leading-snug text-base-content">{{ .Title }}</h5>
-                <p class="mb-3 text-sm text-base-content/70 line-clamp-3">{{ .Summary }}</p>
+                <p class="mb-3 text-sm text-text-secondary line-clamp-3">{{ .Summary }}</p>
                 <a href="{{ .Permalink }}" class="text-sm link-ink text-base-content">
                   Read in {{ .ReadingTime }} minutes
                 </a>
               </div>
             {{ end }}
           {{ else }}
-            <p class="text-base-content/70">No recent posts available.</p>
+            <p class="text-text-secondary">No recent posts available.</p>
           {{ end }}
         </div>
         <div>
           <div class="flex justify-center items-center mb-3 w-full h-48 bg-base-200 rounded-xl">
-            <svg aria-hidden="true" class="w-8 h-8 text-base-content/40" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <svg aria-hidden="true" class="w-8 h-8 text-text-muted" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
               <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"></path>
             </svg>
           </div>
-          <p class="mb-2 text-sm text-base-content/70">I'm gonna advertise one of my side hustles here. Hang tight.</p>
+          <p class="mb-2 text-sm text-text-secondary">I'm gonna advertise one of my side hustles here. Hang tight.</p>
         </div>
       </div>
     </aside>
